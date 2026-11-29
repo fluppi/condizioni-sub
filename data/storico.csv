@@ -108,17 +108,42 @@ data,sito,tipo,valore,n,extra
 2026-11-27,Santa Margherita Ligure,t5,17.94,,
 2026-11-27,Tempesta,t5,14.62,,
 2026-11-27,Tempesta,termoclino,66,,
+2026-11-28,Assenza,secchi,13.6,3,sat=sentinel3
 2026-11-28,Assenza,t5,14.78,,
 2026-11-28,Assenza,termoclino,58,,
+2026-11-28,Campione del Garda,secchi,16.7,13,sat=sentinel3
 2026-11-28,Campione del Garda,t5,14.73,,
 2026-11-28,Campione del Garda,termoclino,63,,
+2026-11-28,Cavalaire-sur-Mer,secchi,14.8,13,kd=0.0588
 2026-11-28,Cavalaire-sur-Mer,t5,17.03,,
 2026-11-28,Cavalaire-sur-Mer,termoclino,109,,
+2026-11-28,Cavalaire-sur-Mer,tur,0.72,715,p90=0.87
+2026-11-28,Lago di Garda,secchi_lago,15.5,,p10=11.3;p90=19.0;cover=0.62
+2026-11-28,Lavagna,secchi,9.7,19,kd=0.0897
 2026-11-28,Lavagna,t5,17.78,,
+2026-11-28,Lavagna,tur,3.0,937,p90=3.37
+2026-11-28,Riva del Garda,secchi,17.0,9,sat=sentinel3
 2026-11-28,Riva del Garda,t5,14.5,,
 2026-11-28,Riva del Garda,termoclino,56,,
+2026-11-28,Salò,secchi,13.9,6,sat=sentinel3
 2026-11-28,Salò,t5,14.86,,
 2026-11-28,Salò,termoclino,72,,
+2026-11-28,Santa Margherita Ligure,secchi,9.0,5,kd=0.0966
 2026-11-28,Santa Margherita Ligure,t5,17.64,,
+2026-11-28,Santa Margherita Ligure,tur,2.48,550,p90=3.2
+2026-11-28,Tempesta,secchi,15.8,16,sat=sentinel3
 2026-11-28,Tempesta,t5,14.45,,
 2026-11-28,Tempesta,termoclino,62,,
+2026-11-29,Assenza,t5,14.6,,
+2026-11-29,Assenza,termoclino,60,,
+2026-11-29,Campione del Garda,t5,14.68,,
+2026-11-29,Campione del Garda,termoclino,68,,
+2026-11-29,Cavalaire-sur-Mer,t5,17.14,,
+2026-11-29,Lavagna,t5,17.55,,
+2026-11-29,Riva del Garda,t5,14.36,,
+2026-11-29,Riva del Garda,termoclino,68,,
+2026-11-29,Salò,t5,14.63,,
+2026-11-29,Salò,termoclino,63,,
+2026-11-29,Santa Margherita Ligure,t5,17.46,,
+2026-11-29,Tempesta,t5,14.47,,
+2026-11-29,Tempesta,termoclino,72,,
