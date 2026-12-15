@@ -164,6 +164,7 @@ data,sito,tipo,valore,n,extra
 2026-12-01,Lavagna,secchi,9.3,36,kd=0.093
 2026-12-01,Lavagna,t5,17.19,,
 2026-12-01,Lavagna,tur,1.36,964,p90=1.87
+2026-12-01,Riva del Garda,secchi,19.2,4,sat=sentinel3
 2026-12-01,Riva del Garda,t5,14.16,,
 2026-12-01,Riva del Garda,termoclino,72,,
 2026-12-01,Salò,t5,14.4,,
@@ -171,6 +172,7 @@ data,sito,tipo,valore,n,extra
 2026-12-01,Santa Margherita Ligure,secchi,9.1,24,kd=0.0954
 2026-12-01,Santa Margherita Ligure,t5,17.18,,
 2026-12-01,Santa Margherita Ligure,tur,0.94,564,p90=1.17
+2026-12-01,Tempesta,secchi,23.3,2,sat=sentinel3
 2026-12-01,Tempesta,t5,14.19,,
 2026-12-01,Tempesta,termoclino,75,,
 2026-12-02,Assenza,secchi,22.7,2,sat=sentinel3
@@ -384,7 +386,9 @@ data,sito,tipo,valore,n,extra
 2026-12-14,Campione del Garda,t5,13.2,,
 2026-12-14,Campione del Garda,termoclino,80,,
 2026-12-14,Cavalaire-sur-Mer,t5,16.5,,
+2026-12-14,Lavagna,secchi,14.2,21,kd=0.0613
 2026-12-14,Lavagna,t5,17.19,,
+2026-12-14,Riva del Garda,secchi,22.3,2,sat=sentinel3
 2026-12-14,Riva del Garda,t5,13.06,,
 2026-12-14,Riva del Garda,termoclino,82,,
 2026-12-14,Salò,t5,13.43,,
@@ -392,3 +396,16 @@ data,sito,tipo,valore,n,extra
 2026-12-14,Santa Margherita Ligure,t5,17.25,,
 2026-12-14,Tempesta,t5,13.04,,
 2026-12-14,Tempesta,termoclino,85,,
+2026-12-15,Assenza,t5,13.1,,
+2026-12-15,Assenza,termoclino,78,,
+2026-12-15,Campione del Garda,t5,13.11,,
+2026-12-15,Campione del Garda,termoclino,78,,
+2026-12-15,Cavalaire-sur-Mer,t5,16.47,,
+2026-12-15,Lavagna,t5,17.14,,
+2026-12-15,Riva del Garda,t5,13.09,,
+2026-12-15,Riva del Garda,termoclino,78,,
+2026-12-15,Salò,t5,13.31,,
+2026-12-15,Salò,termoclino,70,,
+2026-12-15,Santa Margherita Ligure,t5,17.27,,
+2026-12-15,Tempesta,t5,13.08,,
+2026-12-15,Tempesta,termoclino,80,,
